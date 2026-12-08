@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8fafc" />
+    <title>Chaithra M A — Software Developer &amp; Machine Learning Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Chaithra M A — BCA graduate with Machine Learning internship experience in Python and full-stack development in Java &amp; Spring Boot."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <!-- Optional Typography Enhancement with Graceful Local System Fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Self-Contained Stylesheets -->
+    <link rel="stylesheet" href="./css/lenis.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Global Bright Ambient Background Animation Layer (Fixed Behind All Sections) -->
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="ambient-orb ambient-orb--one"></div>
+      <div class="ambient-orb ambient-orb--two"></div>
+      <div class="ambient-orb ambient-orb--three"></div>
+      <div class="ambient-grid"></div>
+      <canvas id="ambient-particles" class="ambient-particles"></canvas>
+    </div>
+
+    <!-- Floating Pill Navigation -->
+    <header class="site-header">
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-pill__brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Chaithra.MA</span>
+        </a>
+        <div class="nav-pill__links">
+          <a href="#about" class="nav-pill__link" data-section="about">About</a>
+          <a href="#experience" class="nav-pill__link" data-section="experience">Experience</a>
+          <a href="#projects" class="nav-pill__link" data-section="projects">Projects</a>
+          <a href="#education" class="nav-pill__link" data-section="education">Education</a>
+          <a href="#contact" class="nav-pill__link" data-section="contact">Contact</a>
+        </div>
+        <button type="button" class="nav-pill__cta" data-open-resume>Resume</button>
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          Menu
+        </button>
+      </nav>
+    </header>
+
+    <div id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#about">About &amp; Skills</a>
+      <a href="#experience">ML Internship</a>
+      <a href="#projects">PetKart Project</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <main>
+      <!-- ================================================================
+           01 // HERO WITH BRIGHT VANTA 3D WEBGL ATMOSPHERE
+           ================================================================ -->
+      <section id="hero" class="hero">
+        <div id="vanta-hero" class="vanta-canvas-layer" aria-hidden="true"></div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              <span>Kolar, Karnataka</span>
+              <span aria-hidden="true">•</span>
+              <span>Open to Software &amp; ML Roles</span>
+            </div>
+
+            <h1 class="hero-title">
+              CHAITHRA
+              <span class="hero-title__gradient">M A</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              <strong>BCA Graduate</strong> · Machine Learning Intern &amp; Java / Spring Boot Developer
+            </p>
+
+            <p class="hero-lead">
+              Motivated Computer Applications graduate combining hands-on Python Machine Learning
+              internship experience with full-stack Java and Spring Boot engineering. Focused on clean
+              object-oriented architecture, thoughtful data analysis, and reliable software delivery.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore Featured Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <button type="button" class="btn btn-ghost" data-open-resume>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                </svg>
+                <span>Preview Resume</span>
+              </button>
+              <a
+                href="https://github.com/chaithraamarnaath"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <div class="hero-meta-bar">
+              <button
+                type="button"
+                class="hero-meta-item"
+                data-copy="chaithraamarnaath@gmail.com"
+                data-copy-label="Email"
+                title="Copy email address"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 6L2 7" />
+                </svg>
+                <span>chaithraamarnaath@gmail.com</span>
+              </button>
+              <button
+                type="button"
+                class="hero-meta-item"
+                data-copy="9353287840"
+                data-copy-label="Phone"
+                title="Copy phone number"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>+91 93532 87840</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="portrait-stage" data-parallax="-0.05">
+            <div class="portrait-card">
+              <div class="portrait-frame">
+                <img
+                  src="./assets/chaithra-portrait.jpg"
+                  alt="Studio portrait of Chaithra M A"
+                  loading="eager"
+                />
+                <div class="portrait-badge">
+                  <div>
+                    <div class="portrait-badge__name">Chaithra M A</div>
+                    <div class="portrait-badge__sub">ML &amp; Java Spring Boot</div>
+                  </div>
+                  <div class="portrait-badge__cgpa">8.87 CGPA</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vanta-Inspired Interactive Canvas Mode Switcher & Telemetry -->
+        <div class="hero-hud">
+          <div class="atmosphere-bar" role="group" aria-label="3D WebGL Background Mode">
+            <span class="atmosphere-bar__label">3D Canvas</span>
+            <button type="button" class="atmosphere-btn is-active" data-atmosphere="fog" aria-pressed="true">
+              Pastel Fog
+            </button>
+            <button type="button" class="atmosphere-btn" data-atmosphere="net" aria-pressed="false">
+              Neural Net
+            </button>
+            <button type="button" class="atmosphere-btn" data-atmosphere="birds" aria-pressed="false">
+              Sky Birds
+            </button>
+            <button type="button" class="atmosphere-btn" data-atmosphere="calm" aria-pressed="false">
+              Calm
+            </button>
+          </div>
+
+          <div class="telemetry-readout" aria-hidden="true">
+            <span>FPS <b id="telemetry-fps">60 FPS</b></span>
+            <span>SCROLL <b id="telemetry-scroll">0%</b></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           VELOCITY-REACTIVE TECH TICKER (Lenis Velocity Driven)
+           ================================================================ -->
+      <div id="marquee-wrap" class="marquee-strip" aria-hidden="true">
+        <div id="marquee-track" class="marquee-track">
+          <div class="marquee-item"><span class="marquee-sep"></span>Java</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Spring Boot</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Python</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Machine Learning</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Data Preprocessing</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>SQL</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Object-Oriented Design</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>RESTful Architecture</div>
+          <!-- Duplicate track for seamless wrap -->
+          <div class="marquee-item"><span class="marquee-sep"></span>Java</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Spring Boot</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Python</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Machine Learning</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Data Preprocessing</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>SQL</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>Object-Oriented Design</div>
+          <div class="marquee-item"><span class="marquee-sep"></span>RESTful Architecture</div>
+        </div>
+      </div>
+
+      <!-- ================================================================
+           02 // ABOUT & CAPABILITIES (Lenis Sticky Split)
+           ================================================================ -->
+      <section id="about" class="section">
+        <div class="container sticky-split">
+          <div class="sticky-pillar" data-reveal>
+            <div class="section-kicker">01 // Profile &amp; Craft</div>
+            <h2 class="section-title">Analytical rigor meets practical software craft.</h2>
+            <p class="section-desc">
+              Grounded in computer science fundamentals and tested across real ML datasets and
+              full-stack Java backends.
+            </p>
+
+            <div class="metric-grid">
+              <div class="metric-card">
+                <div class="metric-card__val">8.87<span>/10</span></div>
+                <div class="metric-card__label">BCA CGPA</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-card__val">9 <span>Months</span></div>
+                <div class="metric-card__label">ML Internship</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-card__val">93.28<span>%</span></div>
+                <div class="metric-card__label">SSLC Distinction</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-card__val">3 <span>Langs</span></div>
+                <div class="metric-card__label">EN · KN · TE</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="about-story-card" data-reveal>
+              <p>
+                I am a motivated Bachelor of Computer Applications (BCA) graduate from SDC College,
+                Kolar (Bangalore North University), with hands-on internship experience in Machine
+                Learning using Python alongside full-stack web development using Java and Spring Boot.
+              </p>
+              <p>
+                I learn new tools quickly, enjoy breaking complex problems into clean, testable
+                steps, and am eager to contribute to and grow within a collaborative software
+                development or machine learning engineering team.
+              </p>
+              <div class="languages-row">
+                <span class="lang-label">Languages</span>
+                <span class="lang-pill">English</span>
+                <span class="lang-pill">Kannada</span>
+                <span class="lang-pill">Telugu</span>
+              </div>
+            </div>
+
+            <div class="skills-panel" data-reveal>
+              <div class="skills-toolbar">
+                <div class="filter-pills" role="group" aria-label="Filter capabilities">
+                  <button type="button" class="filter-pill is-active" data-skill-filter="all" aria-pressed="true">
+                    All
+                  </button>
+                  <button type="button" class="filter-pill" data-skill-filter="ml" aria-pressed="false">
+                    ML &amp; Data
+                  </button>
+                  <button type="button" class="filter-pill" data-skill-filter="backend" aria-pressed="false">
+                    Backend &amp; Java
+                  </button>
+                  <button type="button" class="filter-pill" data-skill-filter="soft" aria-pressed="false">
+                    Core &amp; Soft Skills
+                  </button>
+                </div>
+                <span id="skill-count" class="skill-count">12 capabilities</span>
+              </div>
+
+              <div class="skills-grid">
+                <div class="skill-chip" data-category="ml">
+                  <span class="skill-chip__cat">ML &amp; Data</span>
+                  <span class="skill-chip__name">Python</span>
+                </div>
+                <div class="skill-chip" data-category="ml">
+                  <span class="skill-chip__cat">ML &amp; Data</span>
+                  <span class="skill-chip__name">Machine Learning</span>
+                </div>
+                <div class="skill-chip" data-category="ml">
+                  <span class="skill-chip__cat">ML &amp; Data</span>
+                  <span class="skill-chip__name">Data Preprocessing &amp; Analysis</span>
+                </div>
+                <div class="skill-chip" data-category="backend">
+                  <span class="skill-chip__cat">Backend &amp; Java</span>
+                  <span class="skill-chip__name">Java</span>
+                </div>
+                <div class="skill-chip" data-category="backend">
+                  <span class="skill-chip__cat">Backend &amp; Java</span>
+                  <span class="skill-chip__name">Spring Boot</span>
+                </div>
+                <div class="skill-chip" data-category="backend">
+                  <span class="skill-chip__cat">Backend &amp; Java</span>
+                  <span class="skill-chip__name">SQL</span>
+                </div>
+                <div class="skill-chip" data-category="backend">
+                  <span class="skill-chip__cat">Backend &amp; Java</span>
+                  <span class="skill-chip__name">Object-Oriented Programming</span>
+                </div>
+                <div class="skill-chip" data-category="soft">
+                  <span class="skill-chip__cat">Soft Skill</span>
+                  <span class="skill-chip__name">Problem-Solving</span>
+                </div>
+                <div class="skill-chip" data-category="soft">
+                  <span class="skill-chip__cat">Soft Skill</span>
+                  <span class="skill-chip__name">Teamwork</span>
+                </div>
+                <div class="skill-chip" data-category="soft">
+                  <span class="skill-chip__cat">Soft Skill</span>
+                  <span class="skill-chip__name">Quick Learner</span>
+                </div>
+                <div class="skill-chip" data-category="soft">
+                  <span class="skill-chip__cat">Soft Skill</span>
+                  <span class="skill-chip__name">Communication</span>
+                </div>
+                <div class="skill-chip" data-category="soft">
+                  <span class="skill-chip__cat">Soft Skill</span>
+                  <span class="skill-chip__name">Adaptability</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           03 // INTERNSHIP EXPERIENCE
+           ================================================================ -->
+      <section id="experience" class="section section--alt">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-kicker">02 // Industry Experience</div>
+            <h2 class="section-title">Applied Machine Learning in Production Teams</h2>
+            <p class="section-desc">
+              Nine months of hands-on contribution across data preparation, pattern discovery,
+              model training, and collaborative refinement.
+            </p>
+          </div>
+
+          <article class="exp-card" data-reveal>
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Machine Learning Intern</h3>
+                <div class="exp-company">ProLoTech Solutions LLP</div>
+              </div>
+              <div class="exp-meta">
+                <div class="exp-period">June 2025 – February 2026</div>
+                <div>TC Palya, KR Puram, Bangalore – 560049</div>
+              </div>
+            </div>
+
+            <div class="exp-body-grid">
+              <ul class="exp-bullets">
+                <li>
+                  Worked on machine learning projects using Python, contributing to data
+                  preprocessing, model building, and evaluation.
+                </li>
+                <li>
+                  Analyzed datasets to uncover patterns and support measurable improvements in
+                  model accuracy.
+                </li>
+                <li>
+                  Collaborated with the engineering team on testing and refining machine learning
+                  solutions.
+                </li>
+              </ul>
+
+              <div class="pipeline-explorer">
+                <div class="pipeline-explorer__title">Interactive Internship Workflow</div>
+                <div class="pipeline-tabs" role="tablist" aria-label="ML Internship Stages">
+                  <button
+                    type="button"
+                    class="pipeline-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-stage="prep"
+                  >
+                    <span class="pipeline-tab__step">Stage 01</span>
+                    <span class="pipeline-tab__name">Data Prep</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="pipeline-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-stage="model"
+                  >
+                    <span class="pipeline-tab__step">Stage 02</span>
+                    <span class="pipeline-tab__name">Modeling</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="pipeline-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-stage="eval"
+                  >
+                    <span class="pipeline-tab__step">Stage 03</span>
+                    <span class="pipeline-tab__name">Refinement</span>
+                  </button>
+                </div>
+
+                <div class="pipeline-panel is-active" data-stage-panel="prep">
+                  <h4>Data Preprocessing &amp; Pattern Analysis</h4>
+                  <p>
+                    Cleaned raw datasets, handled missing values and anomalies, and ran exploratory
+                    analysis to surface informative patterns before model training.
+                  </p>
+                  <div class="pipeline-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Data Cleaning</span>
+                    <span class="tag">Pattern Discovery</span>
+                  </div>
+                </div>
+
+                <div class="pipeline-panel" data-stage-panel="model">
+                  <h4>Model Building &amp; Training</h4>
+                  <p>
+                    Implemented and trained Python machine learning models tailored to project
+                    objectives, iterating on feature inputs for stronger predictive signal.
+                  </p>
+                  <div class="pipeline-tags">
+                    <span class="tag">Model Building</span>
+                    <span class="tag">Feature Engineering</span>
+                    <span class="tag">Python</span>
+                  </div>
+                </div>
+
+                <div class="pipeline-panel" data-stage-panel="eval">
+                  <h4>Evaluation &amp; Team Refinement</h4>
+                  <p>
+                    Evaluated accuracy metrics, collaborated with teammates to test edge cases, and
+                    refined solutions to improve reliability and model performance.
+                  </p>
+                  <div class="pipeline-tags">
+                    <span class="tag">Model Evaluation</span>
+                    <span class="tag">Accuracy Tuning</span>
+                    <span class="tag">Team Collaboration</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           04 // FEATURED PROJECT — PETKART
+           ================================================================ -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-kicker">03 // Featured Engineering</div>
+            <h2 class="section-title">PetKart — E-Commerce Platform for Pets</h2>
+            <p class="section-desc">
+              Full-stack web application crafted with Java and Spring Boot following RESTful and
+              object-oriented software engineering principles.
+            </p>
+          </div>
+
+          <div class="project-showcase" data-reveal>
+            <div>
+              <div class="project-badge">Full-Stack Application · Java &amp; Spring Boot</div>
+              <h3 class="project-title">PetKart Commerce Core</h3>
+              <p class="project-summary">
+                Designed and built a full-stack e-commerce platform dedicated to pet products and
+                services, structuring core business workflows around clean object-oriented domain
+                models and RESTful APIs.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  Developed end-to-end e-commerce capabilities for pet products and services using
+                  Java and Spring Boot.
+                </li>
+                <li>
+                  Implemented core workflows including structured product listings and customer order
+                  handling.
+                </li>
+                <li>
+                  Applied RESTful service design and Object-Oriented Programming principles for
+                  modular, maintainable code.
+                </li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">Spring Boot</span>
+                <span class="tech-pill">RESTful APIs</span>
+                <span class="tech-pill">OOP</span>
+                <span class="tech-pill">SQL</span>
+              </div>
+            </div>
+
+            <div class="arch-console" data-parallax="0.03">
+              <div class="arch-console__bar">
+                <div class="window-dots" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </div>
+                <div class="arch-tabs" role="tablist" aria-label="PetKart Architecture Views">
+                  <button
+                    type="button"
+                    class="arch-tab is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-arch-tab="overview"
+                  >
+                    Architecture
+                  </button>
+                  <button
+                    type="button"
+                    class="arch-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-arch-tab="rest"
+                  >
+                    REST Endpoints
+                  </button>
+                  <button
+                    type="button"
+                    class="arch-tab"
+                    role="tab"
+                    aria-selected="false"
+                    data-arch-tab="oop"
+                  >
+                    OOP Design
+                  </button>
+                </div>
+              </div>
+
+              <div class="arch-panel is-active" data-arch-panel="overview">
+<pre><span class="tok-comment">// PetKart Layered Spring Boot Architecture</span>
+<span class="tok-kw">Client UI</span> ──▶ <span class="tok-fn">REST Controllers</span> (Product, Order)
+               │
+               ▼
+          <span class="tok-fn">Service Layer</span> (Business &amp; Order Rules)
+               │
+               ▼
+          <span class="tok-fn">Repository / Persistence</span> (SQL / Domain Entities)
+               │
+               ▼
+          <span class="tok-str">Pet Products, Services &amp; Order Records</span></pre>
+              </div>
+
+              <div class="arch-panel" data-arch-panel="rest">
+<pre><span class="tok-comment">// Core RESTful Resource Responsibilities</span>
+<span class="tok-kw">GET</span>    <span class="tok-str">/api/products</span>        <span class="tok-comment">→ Browse pet products &amp; services</span>
+<span class="tok-kw">GET</span>    <span class="tok-str">/api/products/{id}</span>   <span class="tok-comment">→ Retrieve product specifications</span>
+<span class="tok-kw">POST</span>   <span class="tok-str">/api/orders</span>          <span class="tok-comment">→ Create &amp; validate pet order</span>
+<span class="tok-kw">GET</span>    <span class="tok-str">/api/orders/{id}</span>     <span class="tok-comment">→ Track order handling status</span></pre>
+              </div>
+
+              <div class="arch-panel" data-arch-panel="oop">
+<pre><span class="tok-comment">// Object-Oriented Domain Foundations</span>
+<span class="tok-kw">class</span> <span class="tok-fn">Product</span> { id, name, category, price, stock }
+<span class="tok-kw">class</span> <span class="tok-fn">PetService</span> <span class="tok-kw">extends</span> <span class="tok-fn">CatalogItem</span> { duration, tier }
+<span class="tok-kw">class</span> <span class="tok-fn">Order</span> { orderId, items, totalAmount, status }
+
+<span class="tok-comment">// Encapsulated state transitions &amp; clean separation</span>
+<span class="tok-fn">orderService</span>.<span class="tok-fn">placeOrder</span>(cartItems);</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           05 // EDUCATION
+           ================================================================ -->
+      <section id="education" class="section section--alt">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-kicker">04 // Academic Foundation</div>
+            <h2 class="section-title">Consistent Academic Excellence</h2>
+            <p class="section-desc">
+              Strong quantitative and computing track record across Kolar and Bangalore North
+              University.
+            </p>
+          </div>
+
+          <div class="edu-grid">
+            <article class="edu-card" data-reveal>
+              <div>
+                <div class="edu-card__level">Undergraduate Degree</div>
+                <h3 class="edu-card__title">Bachelor of Computer Applications (BCA)</h3>
+                <p class="edu-card__inst">SDC College, Kolar — Bangalore North University</p>
+              </div>
+              <div class="edu-card__score">
+                <strong>8.87</strong>
+                <span>/ 10 CGPA</span>
+              </div>
+            </article>
+
+            <article class="edu-card" data-reveal>
+              <div>
+                <div class="edu-card__level">Pre-University (EBACs)</div>
+                <h3 class="edu-card__title">Pre-University Course</h3>
+                <p class="edu-card__inst">SDC PU College, Kolar</p>
+              </div>
+              <div class="edu-card__score">
+                <strong>90.6%</strong>
+                <span>Aggregate</span>
+              </div>
+            </article>
+
+            <article class="edu-card" data-reveal>
+              <div>
+                <div class="edu-card__level">Secondary School</div>
+                <h3 class="edu-card__title">Secondary School Leaving Certificate (SSLC)</h3>
+                <p class="edu-card__inst">Sabaramathi High School, Sugatur</p>
+              </div>
+              <div class="edu-card__score">
+                <strong>93.28%</strong>
+                <span>Aggregate</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           06 // CONTACT
+           ================================================================ -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div class="section-kicker">05 // Get in Touch</div>
+            <h2 class="section-title">Ready to contribute to your engineering or ML team.</h2>
+            <p class="section-desc">
+              Seeking entry-level Software Development or Machine Learning opportunities. Reach out
+              directly or preview my resume below.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-cards" data-reveal>
+              <div class="contact-card">
+                <div>
+                  <div class="contact-card__label">Email</div>
+                  <div class="contact-card__val">chaithraamarnaath@gmail.com</div>
+                </div>
+                <button
+                  type="button"
+                  class="copy-chip"
+                  data-copy="chaithraamarnaath@gmail.com"
+                  data-copy-label="Email"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-card">
+                <div>
+                  <div class="contact-card__label">Phone</div>
+                  <div class="contact-card__val">+91 93532 87840</div>
+                </div>
+                <button
+                  type="button"
+                  class="copy-chip"
+                  data-copy="9353287840"
+                  data-copy-label="Phone"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <a
+                class="contact-card"
+                href="https://github.com/chaithraamarnaath"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div>
+                  <div class="contact-card__label">GitHub</div>
+                  <div class="contact-card__val">github.com/chaithraamarnaath</div>
+                </div>
+                <span class="copy-chip">Open ↗</span>
+              </a>
+
+              <div class="contact-card">
+                <div>
+                  <div class="contact-card__label">Location</div>
+                  <div class="contact-card__val">Kolar, Karnataka</div>
+                </div>
+                <button type="button" class="copy-chip" data-open-resume>Resume PDF</button>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form" data-reveal>
+              <div class="form-row">
+                <div class="field">
+                  <label for="msg-name">Your Name</label>
+                  <input id="msg-name" type="text" placeholder="Recruiter / Hiring Manager" required />
+                </div>
+                <div class="field">
+                  <label for="msg-email">Your Email</label>
+                  <input id="msg-email" type="email" placeholder="you@company.com" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="msg-subject">Subject</label>
+                <input
+                  id="msg-subject"
+                  type="text"
+                  placeholder="Entry-Level Software / ML Role"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="msg-body">Message</label>
+                <textarea
+                  id="msg-body"
+                  rows="4"
+                  placeholder="Hi Chaithra, we would love to connect regarding..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <span>Compose Email</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 Chaithra M A · Kolar, Karnataka</span>
+        <span>Built as a standalone static portfolio</span>
+        <button type="button" id="back-to-top" class="back-top-btn">Back to Top ↑</button>
+      </div>
+    </footer>
+
+    <!-- Resume Modal (Mobile-Ready Formatted View + Desktop PDF Preview) -->
+    <div
+      id="resume-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="resume-modal-title"
+    >
+      <div class="modal-dialog" data-lenis-prevent>
+        <div class="modal-header">
+          <div id="resume-modal-title" class="modal-title">Chaithra M A — Resume</div>
+          <div class="modal-actions">
+            <div class="resume-view-switch" role="tablist" aria-label="Resume Display Mode">
+              <button
+                type="button"
+                class="resume-view-btn"
+                role="tab"
+                aria-selected="false"
+                data-resume-view="formatted"
+              >
+                Mobile View
+              </button>
+              <button
+                type="button"
+                class="resume-view-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-resume-view="pdf"
+              >
+                PDF View
+              </button>
+            </div>
+            <a
+              href="./assets/Chaithra_MA_Resume.pdf"
+              download="Chaithra_MA_Resume.pdf"
+              class="copy-chip"
+            >
+              Download PDF
+            </a>
+            <button type="button" class="copy-chip" data-close-resume>Close ✕</button>
+          </div>
+        </div>
+
+        <div class="modal-body" data-lenis-prevent>
+          <div class="resume-panel" data-resume-panel="formatted">
+            <div class="resume-sheet">
+              <h3>CHAITHRA M A</h3>
+              <div class="resume-sheet__meta">
+                chaithraamarnaath@gmail.com · 9353287840 · Kolar, Karnataka<br />
+                GitHub: https://github.com/chaithraamarnaath
+              </div>
+
+              <div class="resume-sheet__block">
+                <h4>Professional Summary</h4>
+                <p>
+                  Motivated BCA graduate with hands-on internship experience in Machine Learning
+                  using Python, along with practical exposure to full-stack development through a
+                  Java and Spring Boot e-commerce project. Quick to learn new technologies, with a
+                  strong foundation in programming and problem-solving, seeking an entry-level
+                  opportunity to contribute to and grow within a software development or machine
+                  learning team.
+                </p>
+              </div>
+
+              <div class="resume-sheet__block">
+                <h4>Technical &amp; Soft Skills</h4>
+                <p>
+                  <strong>Technical:</strong> Java · Python · SQL · Spring Boot · Machine Learning ·
+                  Data Preprocessing &amp; Analysis · Object-Oriented Programming (OOP)
+                </p>
+                <p>
+                  <strong>Soft Skills:</strong> Problem-Solving · Teamwork · Quick Learner ·
+                  Communication · Adaptability
+                </p>
+                <p><strong>Languages:</strong> English · Kannada · Telugu</p>
+              </div>
+
+              <div class="resume-sheet__block">
+                <h4>Internship Experience</h4>
+                <p>
+                  <strong>Machine Learning Intern — ProLoTech Solutions LLP</strong><br />
+                  TC Palya, KR Puram, Bangalore – 560049 | June 2025 – February 2026
+                </p>
+                <ul>
+                  <li>
+                    Worked on machine learning projects using Python, contributing to data
+                    preprocessing, model building, and evaluation
+                  </li>
+                  <li>
+                    Analyzed datasets to uncover patterns and support improvements in model accuracy
+                  </li>
+                  <li>
+                    Collaborated with the team on testing and refining machine learning solutions
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-sheet__block">
+                <h4>Projects</h4>
+                <p>
+                  <strong>PetKart – E-Commerce Platform for Pets</strong><br />
+                  Technologies: Java, Spring Boot
+                </p>
+                <ul>
+                  <li>
+                    Developed "PetKart," a full-stack e-commerce web application for pet products
+                    and services, using Java and Spring Boot
+                  </li>
+                  <li>
+                    Implemented core functionality such as product listings and order handling,
+                    following RESTful and object-oriented design principles
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-sheet__block">
+                <h4>Education</h4>
+                <p>
+                  <strong>Bachelor of Computer Applications (BCA)</strong> — SDC College, Kolar
+                  (Bangalore North University) · CGPA: 8.87 / 10
+                </p>
+                <p>
+                  <strong>Pre-University Course (EBACs)</strong> — SDC PU College, Kolar ·
+                  Percentage: 90.6%
+                </p>
+                <p>
+                  <strong>Secondary School Leaving Certificate (SSLC)</strong> — Sabaramathi High
+                  School, Sugatur · Percentage: 93.28%
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-panel is-active" data-resume-panel="pdf">
+            <iframe src="./assets/Chaithra_MA_Resume.pdf" title="Chaithra M A Resume PDF"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Self-Contained Vendor & App Scripts (Zero dependency on external workspace folders) -->
+    <script src="./js/vendor/three.r134.min.js"></script>
+    <script src="./js/vendor/vanta.fog.min.js"></script>
+    <script src="./js/vendor/vanta.net.min.js"></script>
+    <script src="./js/vendor/vanta.birds.min.js"></script>
+    <script src="./js/lenis-smooth.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
